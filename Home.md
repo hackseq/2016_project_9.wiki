@@ -73,5 +73,24 @@ https://hackseq.slack.com/messages/project9/
 * use PLINK to do initial filtering of SNPs; at least minor allele frequency 0.05 on a population level
 * use windows of 200K bp (?)
 
+# From TC's slides
+
+## Input
+* VCF files (chrom20 for testing) for calculation of LD values as input for the actual algorithm
+* Pre-selected tag SNPs
+* Blacklisted SNPs - not contributing to LD threshold counts, so only LD values can be calculated prior to 
+* SNP scores for selection of tag SNP between SNPs with identical LD scores
+* LD values or count/identity of SNPs above LD threshold for each population
+* Minimum MAF threshold
+* Maximum distance (cM or bp) that SNPs can be apart
+* Maximum number of tag SNPs
+* Minimum LD threshold
+
+## Placeholders
+* Set of candidate SNPs
+* File or dictionary of LD counts/scores
+
+## Output
+* Candidate set of SNP that should be ignored during each iteration
 
 
