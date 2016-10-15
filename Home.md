@@ -16,7 +16,7 @@ https://github.com/vmon588 - Vince
 https://github.com/brianlee99 - Brian
 
 # Group Communication
-
+https://hackseq.slack.com/messages/project9/
 
 # Saturday Morning action items
 - Ayton to get 5 different references panels, each with 1 population left out, in IMPUTE format (excluding ref populations
