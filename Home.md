@@ -23,12 +23,12 @@ https://hackseq.slack.com/messages/project9/
 * https://hackseq.slack.com/messages/git/
 
 # Tomm's proposed tasks in advance of Hackseq
-1. 1) Calculation of LD values with existing code (e.g. PLINK) or new Python code (medium task).
-1. 2) Selection of tag SNPs from phased (and unphased) data with new code (big task).
-1. 3) Automated calling of the LD based method and IMPUTE2 in each cycle of a hybrid algorithm, if we choose to go down this path. Making all elements of the code play well together. (big task)
-1. 4) Evaluation of the hybrid and strictly LD based algorithm (big task).
-1. 5) Evaluation of our algorithm (speed and accuracy) against existing algorithms; e.g. TAGster (big task).
-1. 6) Write a paper (medium task).
+1. Calculation of LD values with existing code (e.g. PLINK) or new Python code (medium task).
+2. Selection of tag SNPs from phased (and unphased) data with new code (big task).
+3. Automated calling of the LD based method and IMPUTE2 in each cycle of a hybrid algorithm, if we choose to go down this path. Making all elements of the code play well together. (big task)
+4. Evaluation of the hybrid and strictly LD based algorithm (big task).
+5. Evaluation of our algorithm (speed and accuracy) against existing algorithms; e.g. TAGster (big task).
+6. Write a paper (medium task).
 
 # Saturday Morning action items
 - Ayton - to get 5 different references panels, each with 1 population left out, in IMPUTE format (excluding ref populations) (?)
