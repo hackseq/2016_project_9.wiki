@@ -30,6 +30,13 @@ https://hackseq.slack.com/messages/project9/
 5. Evaluation of our algorithm (speed and accuracy) against existing algorithms; e.g. TAGster (big task).
 6. Write a paper (medium task).
 
+# 1000 Genomes populations
+* YRI 	Yoruba in Ibadan, Nigeria 	
+* LWK 	Luhya in Webuye, Kenya 	
+* GWD 	Gambian in Western Divisions in the Gambia 	
+* MSL 	Mende in Sierra Leone 	
+* ESN 	Esan in Nigeria 	
+
 # Saturday Morning action items
 - Ayton - to get 5 different references panels, each with 1 population left out, in IMPUTE format (excluding ref populations) (?)
 - Scott, Vince, Marcia - calculate LD on 1000G data using PLINK
@@ -61,8 +68,8 @@ https://hackseq.slack.com/messages/project9/
 - parallelization wouldn't work since won't know budget for each chromosome
 
 # Calculation of LD panels
-PLINK 1.9
-chromosome 20 to start
+* PLINK 1.9
+* chromosome 20 to start
 
 
 
