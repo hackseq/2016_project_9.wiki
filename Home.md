@@ -60,7 +60,7 @@ main problem with Tagster is it takes too long and uses too much memroy
 - output: ~1M tag SNPs - then extract population...impute missing SNPs, see how well it compares
 - don't use rs IDs
 - build 37
-- Illumina has uploaded the ?
+- Illumina has uploaded probe design scores (may be proprietary data). This data summarizes how well SNP chip probes can be designed based on Tm, sequence complexity, etc.
 - Dan and tomm - tag SNP selection
 - Jocelyn - asynchronous processing?
 - VCF files will be split by chromosome -
