@@ -49,7 +49,7 @@ https://hackseq.slack.com/messages/project9/
 - push everything to Github regularly
 - someone gets 1000 genomes haplotype panel and get PLINK, start calculating LD values
 - capture common variation
-- emphasis on writing algorithm, not producing SNPs; existing relevant data is limiting at this point but will improve in the future
+- emphasis on writing algorithm, not producing SNPs; existing relevant data is limiting at this point but will improve in the next few months
 - select tag SNPs from each of 5 1000 Genomes populations, impute with whole panel, exclude population we're going with... (?)
 - TAGster won't work on whole genome data - main problem with TAGster is it takes too long and uses too much memory
 - VCF files - can come 1000 Genomes FTP site
@@ -70,6 +70,8 @@ https://hackseq.slack.com/messages/project9/
 # Calculation of LD panels
 * PLINK 1.9
 * chromosome 20 to start
+* use PLINK to do initial filtering of SNPs; at least minor allele frequency 0.05 on a population level
+* use windows of 200K bp (?)
 
 
 
