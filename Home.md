@@ -12,8 +12,10 @@ https://github.com/shaze - Scott
 https://github.com/marciam - Marcia
 https://github.com/jocelynjyl - Jocelyn
 https://github.com/alyeffy - Alyssa - not present Oct.15
-https://github.com/vmon588 - vince
+https://github.com/vmon588 - Vince
+https://github.com/brianlee99 - Brian
 
+# Group Communication
 
 
 # Saturday Morning action items
