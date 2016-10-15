@@ -38,36 +38,27 @@ https://hackseq.slack.com/messages/project9/
 - Marcia - document on Github
 
 # misc notes from first planning discussion
--PLINK to calculate LD
--push every
--- someone gets 1000G haplotype panel and get PLINK, start calculating LD values
-- capture common variation,
-- emphasis on writing algorithm, not producing SNPs, data is limiting
-- select tag SNPs from each of 5 populations, impute with whole panel, exclude population we're going with...
-- Ayton to get 5 different references panels, each with 1 population left out, in IMPUTE format (excluding ref populations
-- calculate LD panels - Scott, helped by Vince, Marcia
-- TAGster won't work on
-
-- VCF files - can come 1000G, FTP site,
-- - will be computationally heavy in the end when we run the algorithm, can be run on a laptop
-main problem with Tagster is it takes too long and uses too much memroy
-- SNP lists - ?
+- PLINK to calculate LD
+- push everything to Github regularly
+- someone gets 1000 genomes haplotype panel and get PLINK, start calculating LD values
+- capture common variation
+- emphasis on writing algorithm, not producing SNPs; existing relevant data is limiting at this point but will improve in the future
+- select tag SNPs from each of 5 1000 Genomes populations, impute with whole panel, exclude population we're going with... (?)
+- TAGster won't work on whole genome data - main problem with TAGster is it takes too long and uses too much memory
+- VCF files - can come 1000 Genomes FTP site
+- will be computationally heavy in the end when we run the algorithm, but early work can be run on a laptop
 - when 2 tag SNPs, choose the 1 with higher score (Affymetrix?) - white list
-- white list and black list
-- pre-selected SNPs
+- expect to have white list and black list
+- pre-selected SNPs to be included (i.e. "white list")
 - ignore indels
 - input: a vcf for multiple chromosomes
-- output: ~1M tag SNPs - then extract population...impute missing SNPs, see how well it compares
+- output: ~1M tag SNPs 
+- then extract 1 population...impute missing SNPs, see how well it compares (?)
 - don't use rs IDs
-- build 37
-- Illumina has uploaded probe design scores (may be proprietary data). This data summarizes how well SNP chip probes can be designed based on Tm, sequence complexity, etc.
-- Dan and tomm - tag SNP selection
-- Jocelyn - asynchronous processing?
+- we'll use build 37
+- Illumina has uploaded the [relevant data] just recently?
 - VCF files will be split by chromosome -
-- Austin - could we have algorithm run separately on each chromosome?
-- Austin and Jocelyn - to write outline about how to process chromosome separtely
 - parallelization wouldn't work since won't know budget for each chromosome
-- Vince - option on command line to choose 
 
 # Calculation of LD panels
 PLINK 1.9
