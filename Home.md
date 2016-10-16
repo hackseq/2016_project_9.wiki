@@ -115,3 +115,8 @@ https://hackseq.slack.com/messages/project9/
 
 # For later
 * black list
+
+# Sunday morning check-in
+* concentrate on greedy algorithm, not hybrid algorithm
+* Tommy has written lots of code as scaffold.py, including code to select tag SNPs and update counts (i.e. 4 and 5 above)
+* Need someone to generate flow-chart to use in Monday presentation -> Marcia
