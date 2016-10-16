@@ -22,6 +22,14 @@ https://hackseq.slack.com/messages/project9/
 * https://hackseq.slack.com/messages/tech_support/
 * https://hackseq.slack.com/messages/git/
 
+# Background reading
+1. Xu Z, Kaplan NL, Taylor JA. TAGster: efficient selection of LD tag SNPs in single or multiple populations. Bioinformatics. 2007 Dec 1;23(23):3254–5. doi:10.1093/bioinformatics/btm426.
+2. Hoffmann TJ, Zhan Y, Kvale MN, Hesselson SE, Gollub J, Iribarren C, et al. Design and coverage of high throughput genotyping arrays optimized for individuals of East Asian, African American, and Latino race/ethnicity using imputation and a novel hybrid SNP selection algorithm. Genomics. 2011 Dec;98(6):422–30. doi: 10.1016/j.ygeno.2011.08.007.
+3. Gurdasani D, Carstensen T, Tekola-Ayele F, Pagani L, Tachmazidou I, Hatzikotoulas K, et al. The African Genome Variation Project shapes medical genetics in Africa. Nature. 2014 Dec 3;517(7534):327–32. doi: 10.1038/nature13997.
+
+
+
+
 # Tomm's proposed tasks in advance of Hackseq
 1. Calculation of LD values with existing code (e.g. PLINK) or new Python code (medium task).
 2. Selection of tag SNPs from phased (and unphased) data with new code (big task).
