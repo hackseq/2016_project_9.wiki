@@ -104,3 +104,9 @@ https://hackseq.slack.com/messages/project9/
 * Tommy - led the team, provided tech support, software design
 
 # Plan for Sunday
+1. PLINK wrapper
+2. input parser
+3. preselect SNPs
+4. select tag SNPs based on counts
+5. update counts
+6. write output
