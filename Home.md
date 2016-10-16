@@ -93,4 +93,14 @@ https://hackseq.slack.com/messages/project9/
 ## Output
 * Candidate set of SNP that should be ignored during each iteration
 
+# End of day recap for Saturday
+* Ayton - finished with reference panel; wrote script that runs, looks for indices that it should exclude; output on shared space (?); input is IMPUTE2 data set, large file (11GB, compressed?)
+* Scott - calculated LD files; now working on taking request list, find any SNPs that are in LD with that, combine 2 LD files(?)
+* Brian - working on learning concepts
+* Marcia - learned file formats, git, started wiki
+* Jocelyn, Austin - prepared architecture, code for parsing input, argparse
+* Austin - start of python wrapper to call out for PLINK
+* Dan - splitting out VCF files for input
+* Tommy - led the team, provided tech support, software design
 
+# Plan for Sunday
