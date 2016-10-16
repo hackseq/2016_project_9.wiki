@@ -104,9 +104,14 @@ https://hackseq.slack.com/messages/project9/
 * Tommy - led the team, provided tech support, software design
 
 # Plan for Sunday
-1. PLINK wrapper
-2. input parser
-3. preselect SNPs
-4. select tag SNPs based on counts
-5. update counts
-6. write output
+1. PLINK wrapper - Austin to edit to include other functions, such as black list
+2. input parser (done)
+3. preselect SNPs - Scott
+4. select tag SNPs based on counts - Vince
+5. update counts - Vince (combined with selecting tag SNPs)
+6. write output (probably VCF) - Dan
+7. evaluate imputation accuracy w IMPUTE2 - Ayton
+8. visualize results (in R ?), plot w minor allele frequency in X-axis, imputation accuracy on y-axis, for each of 5 populations - Marcia
+
+# For later
+* black list
