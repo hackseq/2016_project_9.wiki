@@ -37,6 +37,10 @@ https://hackseq.slack.com/messages/project9/
 * MSL 	Mende in Sierra Leone 	
 * ESN 	Esan in Nigeria 	
 
+# Various documents
+[Google Slide](https://docs.google.com/presentation/d/1jwjyb-mMTp66bUTc50cLr7wNjX9ON7PxpnFdO5ir9X4)
+[Google Sheet](https://docs.google.com/spreadsheets/d/16LeR9pI2GT1ysvYjREIZKOQfCFdU3JPsl0Jdhlr75gc)
+
 # Saturday Morning action items
 - Ayton - to get 5 different references panels, each with 1 population left out, in IMPUTE format (excluding ref populations) (?)
 - Scott, Vince, Marcia - calculate LD on 1000G data using PLINK
